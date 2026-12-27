@@ -1,6 +1,6 @@
 # CatchBlend
 
-[简体中文](#简体中文)
+[Open CatchBlend](https://loaff123.github.io/catchblend/) · [简体中文](#简体中文)
 
 Four sprinkler zones share a lawn. Eight minutes per zone uses 552 litres. At exactly
 the same volume, **12, 2, 14 and 5 minutes** raise the driest quarter’s average
