@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'self' 'unsafe-inline'">
+<title>CatchBlend · Sprinkler planning</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<header><div class="wrap">
+<strong><svg width="33" height="33" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+<path d="M2 20h30l-4 11H6Z" fill="#9ef1df"/><path d="M17 17V7m6 10 6-9M11 17 5 8" stroke="#ffb454" stroke-width="3" stroke-linecap="round"/>
+</svg>CatchBlend</strong>
+<span id="tag"></span><button id="lang"></button>
+</div></header>
+<main class="wrap">
+  <div class="line top"><h1 id="title"></h1><select id="sample"></select><button id="edit" class="primary"></button></div>
+  <p id="status" role="status"></p>
+  <section id="editor" hidden>
+    <form id="config">
+      <h2 id="settings"></h2>
+      <div id="limits"></div>
+      <p id="hint"></p>
+      <div id="zones"></div>
+      <div class="line"><button type="button" id="add"></button><button type="button" id="remove"></button></div>
+      <p id="invalid" role="alert"></p>
+      <div class="line"><button id="apply" class="primary"></button><button type="button" id="cancel"></button><label for="file" id="import"></label><input type="file" id="file" accept=".json"></div>
+    </form>
+  </section>
+  <div id="result" hidden>
+    <p id="source"></p>
+    <div id="banner" aria-live="polite"></div>
+    <div class="layout">
+      <section class="map">
+        <div class="line"><h2 id="coverage"></h2><select id="scenario"></select></div>
+        <p id="mapNote"></p>
+        <div class="scroller"><div id="grid"></div></div>
+        <div id="legend" class="line"></div>
+        <div id="point" aria-live="polite"></div>
+      </section>
+      <section class="station">
+        <div class="line"><h2 id="controller"></h2><button id="restore"></button></div>
+        <form id="manual">
+          <div id="columns"></div><div id="runs"></div>
+          <button id="audit" class="primary"></button>
+        </form>
+        <div id="auditInfo" role="status"></div>
+        <h3 id="compare"></h3>
+        <div id="methods"></div>
+        <div id="match"><p id="benefit"></p><button id="same"></button></div>
+      </section>
+      <section class="budget">
+        <div class="line"><h2 id="curve"></h2><button id="minimum"></button></div>
+        <p id="reach"></p>
+        <div id="chart"></div>
+        <div class="line"><label for="litres" id="sliderTitle"></label><output for="litres" id="limit"></output></div>
+        <input id="litres" type="range" min="0" step="1">
+        <p id="explain"></p>
+      </section>
+    </div>
+    <section class="delivery">
+      <div class="line"><h2 id="exports"></h2></div>
+      <p id="scope"></p><div id="downloads" class="line"></div>
+    </section>
+  </div>
+  <details>
+    <summary id="guide"></summary>
+    <div id="notes"></div>
+    <label id="auditLabel" for="volumes"></label><textarea id="volumes" rows="2" maxlength="4096"></textarea>
+    <button id="measure"></button><button id="reset"></button>
+    <p id="reading" role="status"></p>
+  </details>
+</main>
+<footer class="wrap" id="footer"></footer>
+<script type="module" src="./app.mjs"></script>
+</html>
